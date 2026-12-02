@@ -1,0 +1,13 @@
+﻿tabla,variable,tipo,unidad,descripcion,valores_o_rango,faltantes_pct
+hechos_nacionales,anio,Entero,año,Año observado de la tasa publicada,2020–2024,0.0
+hechos_nacionales,indicador,Texto,código,Indicador oficial de permanencia,"TDA, TAI",0.0
+hechos_nacionales,nivel,Texto,categoría,Nivel de formación publicado o total nacional,Ver dim_nivel,0.0
+hechos_nacionales,tasa,Decimal,proporción,Tasa publicada en la respectiva serie,0–1,0.0
+hechos_nacionales,variacion_pp,Decimal,puntos porcentuales,100 × (tasa actual − tasa del año anterior de la misma serie),−100 a 100,20.0
+hechos_ies,anio,Entero,año,Año observado de la tasa publicada,2020–2024,0.0
+hechos_ies,indicador,Texto,código,Indicador oficial de permanencia,"TDA, TAI",0.0
+hechos_ies,codigo_ies,Texto,código,Código de institución principal en la fuente,Ver dim_ies,0.0
+hechos_ies,tasa,Decimal,proporción,Tasa publicada en la respectiva serie,0–1,0.0
+hechos_ies,variacion_pp,Decimal,puntos porcentuales,100 × (tasa actual − tasa del año anterior de la misma serie),−100 a 100,21.348733233979136
+dim_ies,codigo_ies,Texto,código,Código de institución principal en la fuente,Ver dim_ies,0.0
+dim_ies,institucion,Texto,nombre,Etiqueta oficial modal entre las hojas consultadas,Ver dim_ies,0.0

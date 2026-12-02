@@ -1,0 +1,2 @@
+﻿fecha,modelo,parametros,semilla,filas_nacionales,filas_ies,diferencia_maxima_conciliacion,segundos
+2026-11-28T21:34:17.072812+00:00,Dimensional descriptivo,"{'periodo': [2020, 2021, 2022, 2023, 2024], 'indicadores': ['TDA', 'TAI']}",42,40,2684,0.0,1.191
